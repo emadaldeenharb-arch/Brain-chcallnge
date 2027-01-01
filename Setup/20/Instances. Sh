@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Brain Challenge – تحدي العقل
+# إعداد وتجهيز 20 نسخة مستقلة مرتبطة بنفس قاعدة البيانات والخلفية
+
+SHARED_API_URL="${SHARED_API_URL:-http://localhost:4000/api/v1}"
+ENV_DIR="./envs"
+mkdir -p "$ENV_DIR"
+
+echo "جارٍ توليد ملفات البيئة لـ 20 نسخة مستقلة..."
+for i in $(seq -w 1 20); do
+  PORT=$((3000 + 10#$i))
+  cat > "$ENV_DIR/.env.instance-$i" <<EOF
+NEXT_PUBLIC_INSTANCE_ID=brain-challenge-$i
+NEXT_PUBLIC_INSTANCE_NAME=تحدي العقل - نسخة $i
+NEXT_PUBLIC_API_BASE_URL=$SHARED_API_URL
+NEXT_PUBLIC_DEFAULT_LANGUAGE=ar
+NEXT_PUBLIC_STORAGE_PREFIX=bc_${i}_
+PORT=$PORT
+EOF
+  echo "تم إنشاء $ENV_DIR/.env.instance-$i (المنفذ: $PORT)"
+done
+
+echo ""
+echo "تم تجهيز ملفات الإعداد للنسخ الـ 20 بنجاح."
+echo "لتشغيل جميع النسخ مع قاعدة البيانات والخلفية المشتركة:"
+echo "  docker compose -f docker-compose.20-instances.yml up -d --build"
+
