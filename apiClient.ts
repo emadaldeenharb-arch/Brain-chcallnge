@@ -4,7 +4,6 @@
 export type SupportedLanguage = 'ar' | 'en' | 'fr' | 'zh' | 'es' | 'ru';
 export type Platform = 'web' | 'android';
 export type GameMode = 'daily' | 'quick' | 'museum' | 'survival' | 'time_attack';
-export type SessionStatus = 'active' | 'finished' | 'abandoned';
 export type LeaderboardScope = 'global' | 'weekly' | 'museum';
 
 export interface Player {
@@ -40,7 +39,7 @@ export interface Question {
 export interface Session {
   id: string;
   mode: GameMode;
-  status: SessionStatus;
+  status: 'active' | 'finished';
   score: number;
   questions: Question[];
   createdAt?: string;
@@ -102,7 +101,7 @@ export class BrainChallengeApiClient {
   private language: SupportedLanguage = 'ar';
 
   constructor(baseUrl = '/api/v1') {
-    this.baseUrl = baseUrl.replace(/\$/, '');
+    this.baseUrl = baseUrl.replace(/\/$/, '');
   }
 
   setToken(token: string | null): void {
