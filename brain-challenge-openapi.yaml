@@ -1,0 +1,113 @@
+openapi: 3.0.3
+info:
+  title: Brain Challenge – تحدي العقل API
+  version: 1.0.0
+  description: REST API للعبة تحدي العقل (الويب والأندرويد) مع المتحف المصري التفاعلي وصانع المعارض.
+servers:
+  - url: /api/v1
+    description: Base API path
+security:
+  - bearerAuth: []
+paths:
+  /auth/register:
+    post:
+      summary: تسجيل لاعب جديد
+      security: []
+      responses:
+        '201': { description: تم إنشاء الحساب بنجاح }
+  /auth/login:
+    post:
+      summary: تسجيل الدخول وإصدار JWT
+      security: []
+      responses:
+        '200': { description: نجاح تسجيل الدخول }
+  /players/me:
+    get:
+      summary: جلب بيانات اللاعب الحالي
+      responses:
+        '200': { description: بيانات اللاعب }
+    patch:
+      summary: تحديث الإعدادات واللغة والمنصة
+      responses:
+        '200': { description: تم التحديث بنجاح }
+  /sessions:
+    post:
+      summary: بدء جلسة تحدٍ جديدة (daily, quick, museum, survival, time_attack)
+      responses:
+        '201': { description: تفاصيل الجلسة }
+  /sessions/{sessionId}:
+    get:
+      summary: جلب تفاصيل الجلسة وحالتها
+      responses:
+        '200': { description: حالة الجلسة }
+  /sessions/{sessionId}/answers:
+    post:
+      summary: إرسال إجابة سؤال وحساب النقاط
+      responses:
+        '200': { description: نتيجة الإجابة }
+  /sessions/{sessionId}/finish:
+    post:
+      summary: إنهاء الجلسة واستلام الملخص والمكافآت
+      responses:
+        '200': { description: ملخص الجلسة }
+  /museum/halls:
+    get:
+      summary: استعراض قاعات المتحف المصري التفاعلي
+      responses:
+        '200': { description: قائمة القاعات }
+  /museum/halls/{hallId}/artifacts:
+    get:
+      summary: جلب القطع الأثرية داخل قاعة محددة
+      responses:
+        '200': { description: قائمة القطع الأثرية }
+  /museum/artifacts/{artifactId}:
+    get:
+      summary: تفاصيل قطعة أثرية والأسئلة المرتبطة بها
+      responses:
+        '200': { description: تفاصيل القطعة }
+  /museum/artifacts/{artifactId}/visit:
+    post:
+      summary: تسجيل زيارة القطعة وتحديث تقدم الاستكشاف
+      responses:
+        '200': { description: تم تسجيل الزيارة }
+  /galleries/me:
+    get:
+      summary: جلب معارض اللاعب المحفوظة والمنشورة
+      responses:
+        '200': { description: قائمة معارض اللاعب }
+  /galleries:
+    post:
+      summary: إنشاء معرض افتراضي جديد
+      responses:
+        '201': { description: تم إنشاء المعرض }
+  /galleries/{galleryId}:
+    patch:
+      summary: تحديث معرض افتراضي
+      responses:
+        '200': { description: تم التحديث }
+  /galleries/community:
+    get:
+      summary: استعراض معارض المجتمع المنشورة
+      responses:
+        '200': { description: قائمة معارض المجتمع }
+  /galleries/{galleryId}/like:
+    post:
+      summary: تسجيل إعجاب بمعرض منشور
+      responses:
+        '200': { description: تم تسجيل الإعجاب }
+  /leaderboard:
+    get:
+      summary: جلب ترتيب اللاعبين
+      responses:
+        '200': { description: قائمة المتصدرين }
+  /achievements:
+    get:
+      summary: قائمة الإنجازات والأوسمة
+      responses:
+        '200': { description: قائمة الإنجازات }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

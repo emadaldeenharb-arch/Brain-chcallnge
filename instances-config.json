@@ -1,0 +1,535 @@
+{
+  "project": "Brain Challenge – تحدي العقل",
+  "version": "1.0.0",
+  "architecture": "multi-instance-shared-backend",
+  "totalInstances": 20,
+  "sharedBackend": {
+    "basePath": "/api/v1",
+    "internalUrl": "http://api:4000/api/v1",
+    "database": "PostgreSQL",
+    "databaseEnvVar": "DATABASE_URL",
+    "auth": "JWT Bearer Token"
+  },
+  "instances": [
+    {
+      "instanceId": "brain-challenge-01",
+      "name": "تحدي العقل - نسخة 01",
+      "port": 3001,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_01_",
+      "androidApplicationId": "com.brainchallenge.instance01"
+    },
+    {
+      "instanceId": "brain-challenge-02",
+      "name": "تحدي العقل - نسخة 02",
+      "port": 3002,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_02_",
+      "androidApplicationId": "com.brainchallenge.instance02"
+    },
+    {
+      "instanceId": "brain-challenge-03",
+      "name": "تحدي العقل - نسخة 03",
+      "port": 3003,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_03_",
+      "androidApplicationId": "com.brainchallenge.instance03"
+    },
+    {
+      "instanceId": "brain-challenge-04",
+      "name": "تحدي العقل - نسخة 04",
+      "port": 3004,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_04_",
+      "androidApplicationId": "com.brainchallenge.instance04"
+    },
+    {
+      "instanceId": "brain-challenge-05",
+      "name": "تحدي العقل - نسخة 05",
+      "port": 3005,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_05_",
+      "androidApplicationId": "com.brainchallenge.instance05"
+    },
+    {
+      "instanceId": "brain-challenge-06",
+      "name": "تحدي العقل - نسخة 06",
+      "port": 3006,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_06_",
+      "androidApplicationId": "com.brainchallenge.instance06"
+    },
+    {
+      "instanceId": "brain-challenge-07",
+      "name": "تحدي العقل - نسخة 07",
+      "port": 3007,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_07_",
+      "androidApplicationId": "com.brainchallenge.instance07"
+    },
+    {
+      "instanceId": "brain-challenge-08",
+      "name": "تحدي العقل - نسخة 08",
+      "port": 3008,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_08_",
+      "androidApplicationId": "com.brainchallenge.instance08"
+    },
+    {
+      "instanceId": "brain-challenge-09",
+      "name": "تحدي العقل - نسخة 09",
+      "port": 3009,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_09_",
+      "androidApplicationId": "com.brainchallenge.instance09"
+    },
+    {
+      "instanceId": "brain-challenge-10",
+      "name": "تحدي العقل - نسخة 10",
+      "port": 3010,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_10_",
+      "androidApplicationId": "com.brainchallenge.instance10"
+    },
+    {
+      "instanceId": "brain-challenge-11",
+      "name": "تحدي العقل - نسخة 11",
+      "port": 3011,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_11_",
+      "androidApplicationId": "com.brainchallenge.instance11"
+    },
+    {
+      "instanceId": "brain-challenge-12",
+      "name": "تحدي العقل - نسخة 12",
+      "port": 3012,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_12_",
+      "androidApplicationId": "com.brainchallenge.instance12"
+    },
+    {
+      "instanceId": "brain-challenge-13",
+      "name": "تحدي العقل - نسخة 13",
+      "port": 3013,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_13_",
+      "androidApplicationId": "com.brainchallenge.instance13"
+    },
+    {
+      "instanceId": "brain-challenge-14",
+      "name": "تحدي العقل - نسخة 14",
+      "port": 3014,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_14_",
+      "androidApplicationId": "com.brainchallenge.instance14"
+    },
+    {
+      "instanceId": "brain-challenge-15",
+      "name": "تحدي العقل - نسخة 15",
+      "port": 3015,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_15_",
+      "androidApplicationId": "com.brainchallenge.instance15"
+    },
+    {
+      "instanceId": "brain-challenge-16",
+      "name": "تحدي العقل - نسخة 16",
+      "port": 3016,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_16_",
+      "androidApplicationId": "com.brainchallenge.instance16"
+    },
+    {
+      "instanceId": "brain-challenge-17",
+      "name": "تحدي العقل - نسخة 17",
+      "port": 3017,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_17_",
+      "androidApplicationId": "com.brainchallenge.instance17"
+    },
+    {
+      "instanceId": "brain-challenge-18",
+      "name": "تحدي العقل - نسخة 18",
+      "port": 3018,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_18_",
+      "androidApplicationId": "com.brainchallenge.instance18"
+    },
+    {
+      "instanceId": "brain-challenge-19",
+      "name": "تحدي العقل - نسخة 19",
+      "port": 3019,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_19_",
+      "androidApplicationId": "com.brainchallenge.instance19"
+    },
+    {
+      "instanceId": "brain-challenge-20",
+      "name": "تحدي العقل - نسخة 20",
+      "port": 3020,
+      "apiBasePath": "/api/v1",
+      "internalApiBaseUrl": "http://api:4000/api/v1",
+      "databaseUrlEnv": "DATABASE_URL",
+      "defaultLanguage": "ar",
+      "supportedLanguages": [
+        "ar",
+        "en",
+        "fr",
+        "zh",
+        "es",
+        "ru"
+      ],
+      "enabledModes": [
+        "daily",
+        "quick",
+        "museum",
+        "survival",
+        "time_attack"
+      ],
+      "storageKeyPrefix": "bc_20_",
+      "androidApplicationId": "com.brainchallenge.instance20"
+    }
+  ]
+}
